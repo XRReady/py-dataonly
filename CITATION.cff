@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use py-dataonly in academic work or open-source projects, please cite it."
+type: software
+title: py-dataonly
+version: 1.1.0
+date-released: 2026-02-03
+authors:
+  - given-names: Dale
+    family-names: Spencer
+    affiliation: Texas Data Safe
+    email: texasdatasafe@gmail.com
+keywords:
+  - ast-analysis
+  - static-verification
+  - non-turing-complete
+  - configuration-security
+  - bounded-evaluation
+  - formal-validation
+license: MIT
+abstract: >
+  PyDataOnly defines a verifiable configuration grammar for Python files. It restricts Python to a non-Turing-complete subset that supports literals, expressions, and formatting, while forbidding control flow, imports, and function calls. Files are statically verified using Python's standard AST before execution, guaranteeing termination and bounded computational complexity. Verified files run directly on the standard Python runtime and can safely combine host-provided values through controlled context injection. This enables expressive, safe configuration with native, frictionless integration, without introducing a new language, interpreter, or toolchain.
+

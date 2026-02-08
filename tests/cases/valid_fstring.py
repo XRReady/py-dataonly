@@ -1,0 +1,1 @@
+greeting = f"Hello {name}"

@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "py-dataonly"
+version = "1.1.0"
+description = "Native, frictionless integration of verified content via a stateless Python verifier."
+readme = "README.md"
+authors = [
+    {name = "Dale Spencer", email = "texasdatasafe@gmail.com"}
+]
+license = {text = "MIT"}
+keywords = ["security", "configuration", "AST", "static-analysis", "sandboxing"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Topic :: Security",
+]
+requires-python = ">=3.10"
+dependencies = []
+
+[project.urls]
+"Homepage" = "https://github.com/XRReady/py-dataonly"
+"Bug Tracker" = "https://github.com/XRReady/py-dataonly/issues"
+
+[project.scripts]
+pydataonly = "py_dataonly.__main__:main"
+
+[project.optional-dependencies]
+test = [
+    "pytest",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+minversion = "6.0"
+addopts = "-ra -q"
+testpaths = ["tests"]
+pythonpath = ["src"]
